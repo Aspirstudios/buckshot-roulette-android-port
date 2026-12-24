@@ -14,12 +14,12 @@ Unofficial fan port of **Buckshot Roulette** for Android. Not affiliated with th
 # ℙ𝕣𝕠𝕛𝕖𝕔𝕥 𝕊𝕥𝕒𝕥𝕦𝕤
 
 ```
-<div align="center">
+
 [ 𝕆𝕂 ]  ℂ𝕠𝕣𝕖 𝕘𝕒𝕞𝕖𝕡𝕝𝕒𝕪
 [ 𝕆𝕂 ]  𝕊𝕚𝕟𝕘𝕝𝕖 𝕡𝕝𝕒𝕪𝕖𝕣
 [𝔹𝕌𝔾 ]  𝕄𝕚𝕟𝕠𝕣 𝕘𝕣𝕒𝕡𝕙𝕚𝕔𝕤 / 𝕤𝕠𝕦𝕟𝕕 / 𝕌𝕀 𝕘𝕝𝕚𝕥𝕔𝕙𝕖𝕤
 [𝔽𝔸𝕀𝕃]  𝕄𝕦𝕝𝕥𝕚𝕡𝕝𝕒𝕪𝕖𝕣
-</div>
+
 ```
 
 
